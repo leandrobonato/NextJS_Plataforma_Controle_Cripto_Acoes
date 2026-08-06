@@ -1,0 +1,1 @@
+# NextJS_Plataforma_Controle_Cripto_Acoes
